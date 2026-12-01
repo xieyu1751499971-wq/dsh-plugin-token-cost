@@ -165,4 +165,6 @@ pricing cases run against the HTML fixtures in `test/fixtures/`.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE). This plugin targets DeepSeek Harness, which is also
+MIT-licensed; the Harness sources it references for contracts, markup and styling
+are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
